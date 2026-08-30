@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Interactive Javascript Quiz</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+       <div id="quiz-container" class="card">
+    <!-- Question View -->
+    <div id="quiz-screen">
+      <div class="progress" id="progress-text">Question 1 of 8</div>
+      <h2 id="question-text"></h2>
+      <div id="options-container" class="options-grid"></div>
+      <button id="next-btn" class="btn" disabled>Next Question</button>
+    </div>
+
+    <!-- Results View -->
+    <div id="result-screen" class="hidden">
+      <h2>Quiz Complete!</h2>
+      <p id="score-text"></p>
+      <button id="restart-btn" class="btn">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  
+    </body>
+</html>

@@ -1,0 +1,17 @@
+Requirements:
+● Create a questions array with at least 8 question objects — each with a
+question string, an options array of 4 strings, and the correct answer
+string.
+● Render the current question text and 4 option buttons dynamically to
+the page using DOM methods — no hardcoded question HTML in the
+HTML file.
+● On clicking an option: highlight the selected button green if correct or
+red if wrong, and reveal the correct answer if the wrong option was
+chosen.
+● Track the score in a variable — increment it on each correct answer.
+● Add a 'Next Question' button that advances to the next question using
+an index variable — disable or hide it until an option is selected.
+● After the last question, show a final score screen: 'You scored X out of 8
+— [feedback message based on score]'.
+● Add a 'Restart Quiz' button on the final screen that resets the index,
+score, and renders the first question again.
